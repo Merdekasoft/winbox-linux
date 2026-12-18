@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=WinBox
+Comment=WinBox - MikroTik RouterOS GUI
+Exec=WinBox
+Icon=winbox
+Terminal=false
+Categories=Network;System;
